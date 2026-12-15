@@ -7,4 +7,4 @@ CS student at GITAM. I build Mac apps, offline-first web apps, and systems code 
 
 **My latest creation:** [MacReach](https://github.com/VarunMatta5625/macreach), control your Mac from any browser.
 
-**Creations:** [Cub](https://github.com/VarunMatta5625/Cub) · [MacReach](https://github.com/VarunMatta5625/macreach) · [Offline-first event check-in app](https://github.com/VarunMatta5625/homecoming-checkin-showcase)
+**Creations:** [Local-first study notebook for Mac (Markdown, LaTeX, PDFs, flashcards)](https://github.com/VarunMatta5625/Cub) · [MacReach](https://github.com/VarunMatta5625/macreach) · [Offline-first event check-in app](https://github.com/VarunMatta5625/homecoming-checkin-showcase)
