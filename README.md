@@ -6,3 +6,5 @@ CS student at GITAM. I build Mac apps, offline-first web apps, and systems code 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 
 **My latest creation:** [MacReach](https://github.com/VarunMatta5625/macreach), control your Mac from any browser.
+
+**Creations:** [Cub](https://github.com/VarunMatta5625/Cub) · [MacReach](https://github.com/VarunMatta5625/macreach) · [Offline-first event check-in app](https://github.com/VarunMatta5625/homecoming-checkin-showcase)
